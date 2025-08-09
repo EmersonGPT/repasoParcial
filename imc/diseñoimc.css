@@ -1,0 +1,11 @@
+body {
+    background: #eaf0fa;
+    color: #1e3799;
+}
+h1, .titulo {
+    color: #1e3799;
+}
+.btn-primary {
+    background: #1e3799;
+    border: none;
+}
